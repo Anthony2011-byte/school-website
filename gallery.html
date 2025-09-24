@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Gallery - My Private Secondary School</title>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/placeholder-logo.png" alt="School logo" class="logo">
+        <div class="brand-text"><h1 class="school-name">My Private Secondary School</h1></div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="academics.html">Academics</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="news.html">News</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-header"><h1>Gallery</h1><p>Scenes from school life.</p></section>
+
+    <section class="gallery-grid">
+      <a href="images/gallery1.jpg" class="lightbox"><img src="images/gallery1.jpg" alt=""></a>
+      <a href="images/gallery2.jpg" class="lightbox"><img src="images/gallery2.jpg" alt=""></a>
+      <a href="images/gallery3.jpg" class="lightbox"><img src="images/gallery3.jpg" alt=""></a>
+      <a href="images/gallery4.jpg" class="lightbox"><img src="images/gallery4.jpg" alt=""></a>
+      <a href="images/gallery5.jpg" class="lightbox"><img src="images/gallery5.jpg" alt=""></a>
+      <a href="images/gallery6.jpg" class="lightbox"><img src="images/gallery6.jpg" alt=""></a>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox-modal" aria-hidden="true">
+    <button class="close" aria-label="Close">✕</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <footer class="site-footer small">
+    <div class="container footer-grid">
+      <div>
+        <img src="images/placeholder-logo.png" alt="logo" class="logo-sm">
+        <p>© 2025 My Private Secondary School</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
